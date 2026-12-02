@@ -2,11 +2,11 @@
 
 let userEmail = "ehiojee@yahoo.com";
 let name = "Ehis";
-let age = 19;
+let userAge = 19;
 
-age = age + 1;
+userAge = userAge + 1;
 
-console.log(age);
+console.log(userAge);
 
 // const keyword
 
@@ -40,3 +40,26 @@ console.log(comparison);
 
 let compare = "4" !== 4;
 console.log(compare);
+
+// Condition
+
+let hasMembership = true;
+let signedIn = true;
+
+if (hasMembership === true) {
+  console.log("show user the video");
+} else if (signedIn === true) {
+  console.log("tell user to upgrade their account");
+} else {
+  console.log("tell user to log in");
+}
+
+let age = 23;
+
+if (age > 18) {
+  console.log(`You 're ${age} years old, you may enter the club`);
+} else if (age === 18) {
+  console.log(`You just turned ${age}, welcome`);
+} else {
+  console.log(`You're ${age} years old, get outta here!`);
+}
