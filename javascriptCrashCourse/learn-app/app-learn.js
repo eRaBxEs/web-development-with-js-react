@@ -89,3 +89,6 @@ let hasId2 = true;
 if (age2 >= 18 || hasId2) {
   console.log("You may enter the club");
 }
+
+// Falsey values when converted into boolean are false: undefined, null, NaN, 0, "", false
+// While every other value in Javascript is considered a truthy value when converted into boolean
