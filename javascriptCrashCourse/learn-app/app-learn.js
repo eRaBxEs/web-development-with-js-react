@@ -63,3 +63,29 @@ if (age > 18) {
 } else {
   console.log(`You're ${age} years old, get outta here!`);
 }
+
+// Logical operators with AND : &&
+console.log(true && true);
+console.log(false && true);
+console.log(true && false);
+console.log(false && false);
+
+let clubAge = 18;
+let hasId = true;
+
+if (age >= 18 && hasId) {
+  console.log("You may enter the club");
+}
+
+// Logical operators with OR : ||
+console.log(true || true);
+console.log(false || true);
+console.log(true || false);
+console.log(false || false);
+
+let clubAge2 = 18;
+let hasId2 = true;
+
+if (age2 >= 18 || hasId2) {
+  console.log("You may enter the club");
+}
