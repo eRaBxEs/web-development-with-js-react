@@ -92,3 +92,4 @@ if (age2 >= 18 || hasId2) {
 
 // Falsey values when converted into boolean are false: undefined, null, NaN, 0, "", false
 // While every other value in Javascript is considered a truthy value when converted into boolean
+// Examples of Truthy values: All numbers, All strings that aren't empty, Empty arrays and objects
