@@ -114,3 +114,16 @@ console.log(Boolean(777));
 console.log(Boolean("so true"));
 console.log(Boolean({}));
 console.log(Boolean([]));
+
+// Ternary Operator
+let isRaining = true;
+isRaining ? console.log("it is raining!") : console.log("it is not raining!");
+
+let myAge = 19;
+let hasMyId = false;
+
+let str = myAge >= 18 && hasMyId ? "You may enter" : "You may not enter";
+console.log(str);
+
+let str2 = myAge >= 18 || hasMyId ? "You may enter" : "You may not enter";
+console.log(str2);
