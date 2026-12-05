@@ -136,3 +136,18 @@ let userHasMembership = true;
 let videoPermission =
   loggedIn && userHasMembership ? "show video" : "don't show video";
 console.log(videoPermission);
+
+// Loops: Save us from DRY: dont repeat Yourself
+// use a while loop
+let counter = 1;
+
+while (counter <= 20) {
+  console.log(counter);
+  counter = counter + 1;
+}
+
+console.log("while loop finished running");
+
+for (let i = 0; i < 5; i++) {
+  console.log(i);
+}
