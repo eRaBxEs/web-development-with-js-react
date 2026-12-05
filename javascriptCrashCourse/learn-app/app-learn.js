@@ -127,3 +127,12 @@ console.log(str);
 
 let str2 = myAge >= 18 || hasMyId ? "You may enter" : "You may not enter";
 console.log(str2);
+
+// task on ternary operator
+let loggedIn = true;
+let userHasMembership = true;
+
+// "show video" : "don't show video"
+let videoPermission =
+  loggedIn && userHasMembership ? "show video" : "don't show video";
+console.log(videoPermission);
