@@ -198,3 +198,19 @@ strLen = "ASAP Frontend";
 for (let i = 0; i < strLen.length; i++) {
   console.log(strLen[i]);
 }
+
+// Functions
+// function declaration
+function greetUser(name, time) {
+  console.log(`Good ${time}, ${name}`);
+}
+
+// call the function
+greetUser("Henry", "afternoon");
+greetUser("Vicky", "morning");
+
+function main() {
+  return "ASAP Frontend";
+}
+
+main();
