@@ -179,3 +179,22 @@ for (let i = 1; i <= 15; i++) {
     console.log(`${i} - Frontend`);
   }
 }
+
+/** Print out all the characters from the string:
+ * "ASAP Frontend"
+ *
+ * @example
+ * "A"
+ * "S"
+ * "A"
+ * "P"
+ * ...
+ * "e"
+ * "n"
+ * "d"
+ */
+
+strLen = "ASAP Frontend";
+for (let i = 0; i < strLen.length; i++) {
+  console.log(strLen[i]);
+}
