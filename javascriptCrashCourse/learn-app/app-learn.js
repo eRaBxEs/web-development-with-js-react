@@ -86,10 +86,31 @@ console.log(false || false);
 let clubAge2 = 18;
 let hasId2 = true;
 
-if (age2 >= 18 || hasId2) {
+if (clubAge2 >= 18 || hasId2) {
   console.log("You may enter the club");
 }
 
 // Falsey values when converted into boolean are false: undefined, null, NaN, 0, "", false
 // While every other value in Javascript is considered a truthy value when converted into boolean
 // Examples of Truthy values: All numbers, All strings that aren't empty, Empty arrays and objects
+
+// Truthy value:
+if ("Henry is cool") {
+  console.log("You may enter!");
+}
+
+if ("") {
+  console.log("I will not run!");
+}
+
+// falsey values
+console.log(Boolean(NaN));
+console.log(Boolean(undefined));
+console.log(Boolean(null));
+console.log(Boolean(false));
+
+// truthy values
+console.log(Boolean(777));
+console.log(Boolean("so true"));
+console.log(Boolean({}));
+console.log(Boolean([]));
