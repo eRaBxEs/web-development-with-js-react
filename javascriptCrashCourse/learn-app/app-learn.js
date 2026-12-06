@@ -285,3 +285,15 @@ let filterArray = array.filter((element) => {
 });
 
 console.log(filterArray);
+// more examples using filter method
+let arrayNums = [20, 15, 10, 30];
+
+let filterNums = arrayNums.filter((element) => {
+  console.log(element);
+  if (element <= 15) {
+    // filter out only elements that are greater than 15
+    return true;
+  }
+});
+
+console.log(filterNums);
