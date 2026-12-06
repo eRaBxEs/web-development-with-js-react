@@ -297,3 +297,11 @@ let filterNums = arrayNums.filter((element) => {
 });
 
 console.log(filterNums);
+
+let filterNums2 = arrayNums.filter((element) => {
+  return element <= 15;
+});
+console.log(filterNums2);
+
+let filterNums3 = arrayNums.filter((element) => element <= 15);
+console.log(filterNums3);
