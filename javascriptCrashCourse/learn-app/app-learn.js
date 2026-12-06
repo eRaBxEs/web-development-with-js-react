@@ -252,3 +252,13 @@ const convertUsdToAud2 = (dollars) => {
 };
 
 console.log(convertUsdToAud2(1000));
+
+// arrays in javascript
+let array = ["apples", "bananas", "eggs", "milk"];
+console.log(array);
+
+// elements of an array
+console.log(array[0]);
+
+// last element of an array
+console.log(array[array.length - 1]);
