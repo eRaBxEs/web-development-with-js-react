@@ -262,3 +262,26 @@ console.log(array[0]);
 
 // last element of an array
 console.log(array[array.length - 1]);
+
+// array method
+// push: mutatating method
+array.push("bread");
+console.log(array); // javascript executes code line by line
+
+// filter: non-mutatting method
+array.filter((element) => {
+  console.log(element);
+});
+
+let filteredArray = array.filter((element) => {
+  console.log(element); // here the filtered array as defined is not returning any value
+});
+
+console.log(filteredArray);
+
+let filterArray = array.filter((element) => {
+  console.log(element);
+  return true;
+});
+
+console.log(filterArray);
