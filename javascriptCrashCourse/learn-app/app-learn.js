@@ -214,3 +214,34 @@ function main() {
 }
 
 main();
+
+function sumA(num1, num2) {
+  num1 + num2;
+}
+
+console.log(sumA(5, 4)); // will return undefined in the console
+
+function sum(num1, num2) {
+  return (num1, num2);
+}
+
+console.log(sum(5, 4));
+
+/** Create a function that converts $USD into $AUD
+ *
+ * $AUD to $USD Formula:
+ * AUD = USD x 1.5
+ *
+ * @example
+ * convertUsdToAud(1000) -> 1500
+ * convertUsdToAud(500) -> 750
+ * convertUsdToAud(200) -> 300
+ *  */
+
+function convertUsdToAud(usd) {
+  return usd * 1.5;
+}
+
+console.log(convertUsdToAud(1000));
+console.log(convertUsdToAud(500));
+console.log(convertUsdToAud(200));
