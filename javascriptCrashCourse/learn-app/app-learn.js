@@ -245,3 +245,10 @@ function convertUsdToAud(usd) {
 console.log(convertUsdToAud(1000));
 console.log(convertUsdToAud(500));
 console.log(convertUsdToAud(200));
+
+// second way of creating functions: Arrow function
+const convertUsdToAud2 = (dollars) => {
+  return dollars * 1.5;
+};
+
+console.log(convertUsdToAud2(1000));
