@@ -305,3 +305,25 @@ console.log(filterNums2);
 
 let filterNums3 = arrayNums.filter((element) => element <= 15);
 console.log(filterNums3);
+
+/** Night Club Exercise: use a function
+ *
+ * Filter out all the people who are not 18+years old
+ *
+ * @example
+ *
+ * [18, 20, 16, 15, 21] -> [18, 20, 21]
+ * [16, 17, 14, 15, 19] -> [19]
+ * [20, 22, 26, 20] -> [20, 22, 26, 20]
+ */
+
+function adultAge(arrayAge) {
+  let adultAge = arrayAge.filter((element) => {
+    return element >= 18;
+  });
+  return adultAge;
+}
+
+console.log(adultAge([18, 20, 16, 15, 21]));
+console.log(adultAge([16, 17, 14, 15, 19]));
+console.log(adultAge([20, 22, 26, 20]));
