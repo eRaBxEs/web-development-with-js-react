@@ -327,3 +327,10 @@ function adultAge(arrayAge) {
 console.log(adultAge([18, 20, 16, 15, 21]));
 console.log(adultAge([16, 17, 14, 15, 19]));
 console.log(adultAge([20, 22, 26, 20]));
+
+// looping through the elements in an array
+let people = [18, 20, 16, 15, 21];
+
+for (let i = 0; i < people.length; i++) {
+  console.log(people[i]);
+}
