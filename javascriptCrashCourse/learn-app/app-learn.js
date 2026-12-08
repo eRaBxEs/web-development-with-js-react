@@ -306,7 +306,7 @@ console.log(filterNums2);
 let filterNums3 = arrayNums.filter((element) => element <= 15);
 console.log(filterNums3);
 
-/** Night Club Exercise: use a function
+/** Night Club Exercise
  *
  * Filter out all the people who are not 18+years old
  *
@@ -317,6 +317,7 @@ console.log(filterNums3);
  * [20, 22, 26, 20] -> [20, 22, 26, 20]
  */
 
+// : use a function
 function adultAge(arrayAge) {
   let adultAge = arrayAge.filter((element) => {
     return element >= 18;
@@ -334,3 +335,13 @@ let people = [18, 20, 16, 15, 21];
 for (let i = 0; i < people.length; i++) {
   console.log(people[i]);
 }
+
+// solve using for loop and push
+let allowedAge = [];
+for (let i = 0; i < people.length; i++) {
+  if (people[i] >= 18) {
+    allowedAge.push(people[i]);
+  }
+}
+
+console.log(allowedAge);
