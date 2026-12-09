@@ -397,3 +397,38 @@ for (let i = 0; i < usDollars.length; i++) {
   ausDollars.push(usDollars[i] * 1.5);
 }
 console.log(ausDollars);
+
+// Objects
+let user = {
+  email: "example@gmail.com",
+  password: "test1234",
+  name: "John Doe",
+  discord: "examplediscord",
+  subscription: "VIP+",
+  lessonCompleted: [1, 2, 3],
+};
+
+console.log(user);
+console.log(user.email);
+
+let users = [
+  {
+    email: "example@gmail.com",
+    password: "test1234",
+    name: "John Doe",
+    discord: "examplediscord",
+    subscription: "VIP+",
+    lessonCompleted: [1, 2, 3],
+  },
+  {
+    email: "henryerabor@gmail.com",
+    password: "test1234",
+    name: "Henry Erabor",
+    discord: "ehisdiscord",
+    subscription: "VIP+",
+    lessonCompleted: [1, 2, 3, 4, 5],
+  },
+];
+
+console.log(users[0].lessonCompleted);
+console.log(users[0].lessonCompleted.map((element) => element * 3));
