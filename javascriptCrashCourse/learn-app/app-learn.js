@@ -377,3 +377,23 @@ let auDollars = usDollars.map((element) => {
 });
 
 console.log(auDollars);
+
+/** Currency Converter Exercise
+ *
+ * Turn each element in an array from USD to AUD
+ * without using the .map method
+ *
+ * USD to AUD formula:
+ * AUD * USD x 1.5
+ *
+ * @example
+ * [10, 20, 30, 40] -> [15, 30, 45, 60]
+ * [100, 150, 35] -> [150, 225, 52.5]
+ *
+ */
+
+let ausDollars = [];
+for (let i = 0; i < usDollars.length; i++) {
+  ausDollars.push(usDollars[i] * 1.5);
+}
+console.log(ausDollars);
