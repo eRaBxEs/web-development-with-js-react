@@ -432,3 +432,33 @@ let users = [
 
 console.log(users[0].lessonCompleted);
 console.log(users[0].lessonCompleted.map((element) => element * 3));
+
+/** Sign Up for Challenge
+ *
+ * Create a function that accepts the parameters
+ * email
+ * password
+ * name
+ * discord
+ * subscription
+ * lessonCompleted
+ *
+ * Inside the Sign Up function:
+ * Use those parameters to create a user object
+ * Push that object onto the 'users' array
+ */
+
+function signUp(user) {
+  users.push(user);
+}
+
+signUp({
+  email: "jamesjack@gmail.com",
+  password: "pass777",
+  name: "james jack",
+  discord: "jamesdiscord",
+  subscription: "VIP",
+  lessonCompleted: [1, 2, 3],
+});
+
+console.log(users);
