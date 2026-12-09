@@ -345,3 +345,14 @@ for (let i = 0; i < people.length; i++) {
 }
 
 console.log(allowedAge);
+
+let arrayNum = [1, 2, 3, 4, 5];
+
+let = newArray = arrayNum.map((element) => {
+  // using a call back function
+  // map method is also a non-mutating method
+  console.log(element);
+  return null;
+});
+
+console.log(newArray);
