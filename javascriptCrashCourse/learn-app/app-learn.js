@@ -356,3 +356,24 @@ let = newArray = arrayNum.map((element) => {
 });
 
 console.log(newArray);
+
+/** Currency Converter Exercise
+ *
+ * Turn each element in an array from USD to AUD
+ *
+ * USD to AUD formula:
+ * AUD * USD x 1.5
+ *
+ * @example
+ * [10, 20, 30, 40] -> [15, 30, 45, 60]
+ * [100, 150, 35] -> [150, 225, 52.5]
+ *
+ */
+
+let usDollars = [10, 20, 30, 40];
+
+let auDollars = usDollars.map((element) => {
+  return element * 1.5;
+});
+
+console.log(auDollars);
